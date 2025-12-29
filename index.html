@@ -9,54 +9,53 @@
   <body>
     <h1>Shopping Cart</h1>
     <div id="main-container">
-    <div id="right-side">
-      <div id="items">
-        <!-- Items will be dynamically added here -->
-        <h3>Add your items</h3>
-        <form id="item-form">
-          <label for="item-name">Item Name</label>
-          <input type="text" id="item-name" required />
-          <label for="category">Select Category</label>
-          <select id="category" required>
-            <option value="">--Select--</option>
-            <option value="electronics">Electronics</option>
-            <option value="clothing">Clothing</option>
-            <option value="food">Food</option>
-          </select>
-          <button type="submit">Add to Cart</button>
-        </form>
+      <div id="right-side">
+        <div id="items">
+          <!-- Items will be dynamically added here -->
+          <h3>Add your items</h3>
+          <form id="item-form">
+            <label for="item-name">Item Name</label>
+            <input type="text" id="item-name" required />
+            <label for="category">Select Category</label>
+            <select id="category" required>
+              <option value="">--Select--</option>
+              <option value="electronics">Electronics</option>
+              <option value="clothing">Clothing</option>
+              <option value="food">Food</option>
+            </select>
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+      </div>
+      <div id="left-side">
+        <div id="cart-items-list">
+          <h3>Your Cart</h3>
+
+          <!-- Electronics Category -->
+          <div class="category" data-category="electronics">
+            <h4>Electronics</h4>
+            <div class="cart-items"></div>
+            <button class="remove-category">Remove Electronics Items</button>
+          </div>
+
+          <!-- Clothing Category -->
+          <div class="category" data-category="clothing">
+            <h4>Clothing</h4>
+            <div class="cart-items"></div>
+            <button class="remove-category">Remove Clothing Items</button>
+          </div>
+
+          <!-- Food Category -->
+          <div class="category" data-category="food">
+            <h4>Food</h4>
+            <div class="cart-items"></div>
+            <button class="remove-category">Remove Food Items</button>
+          </div>
+
+          <h3>Total Items: <span id="total-items">0</span></h3>
+        </div>
       </div>
     </div>
-    <div id="left-side">
-      <div id="cart-items-list">
-  <h3>Your Cart</h3>
-
-  <!-- Electronics Category -->
-  <div class="category" data-category="electronics">
-    <h4>Electronics</h4>
-    <div class="cart-items"></div>
-    <button class="remove-category">Remove Electronics Items</button>
-  </div>
-
-  <!-- Clothing Category -->
-  <div class="category" data-category="clothing">
-    <h4>Clothing</h4>
-    <div class="cart-items"></div>
-    <button class="remove-category">Remove Clothing Items</button>
-  </div>
-
-  <!-- Food Category -->
-  <div class="category" data-category="food">
-    <h4>Food</h4>
-    <div class="cart-items"></div>
-    <button class="remove-category">Remove Food Items</button>
-  </div>
-
-  <h3>Total Items: <span id="total-items">0</span></h3>
-</div>
-
-    </div>
-    </div>
-    <script src="script.js"></script>
+    <script src="index.js"></script>
   </body>
 </html>
